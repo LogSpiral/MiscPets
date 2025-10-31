@@ -1,0 +1,3 @@
+displayName = 其它小伙伴MiscLittleFriends
+author = 杂项
+version = 0.1
